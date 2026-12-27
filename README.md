@@ -1,4 +1,3 @@
-
 # Gooper View
 
 A free Escape from Tarkov companion for Windows. It tracks your tasks live while you play, and gives you and your
@@ -22,11 +21,11 @@ Windows 10 or 11. The app updates itself (never during a raid).
 1. Install Gooper View (above).
 2. Open the invite link your friend sends you and click **Join**.
 
-That's it: no account needed. Click a voice channel to talk, **Go live** to share your game, **View** to watch a
-friend.
+That's it: no account needed. Click a voice channel to talk, **Go live** to share your game, **Watch** to see a
+friend's.
 
 Streams open in their own window, so the chat stays in view. Switch at the top between **Focus** (one big
-picture), **Grid** (everyone the same size) and **Squad** (the stream with that player's raid map and tasks).
+picture), **Grid** (everyone the same size) and **Map** (the stream with that player's raid map and tasks).
 Double-click a stream for full screen; Esc leaves.
 
 ## Host your own server (optional)
@@ -44,7 +43,7 @@ Cloudflare's free plan covers 1,000 GB of streaming a month; the app stops strea
 
 ## If something goes wrong
 
-- **No tasks showing:** Settings › Logs › pick Tarkov's Logs folder (BSG launcher: inside the game folder;
+- **No tasks showing:** Settings › Logs and game data › pick Tarkov's Logs folder (BSG launcher: inside the game folder;
   Steam: right-click Tarkov › Manage › Browse local files › build › Logs).
 - **A stream freezes or won't connect:** usually a home router. Try again, or have the other person host.
 - **Anything else:** [open an issue](../../issues) and say what happened. Attaching
