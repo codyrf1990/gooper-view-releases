@@ -1,7 +1,7 @@
 # Gooper View
 
-A free Escape from Tarkov companion for Windows. It tracks your tasks live while you play, and gives you and your
-friends a private server for chat, voice and watching each other's streams.
+A free Escape from Tarkov companion for Windows. It tracks your tasks live while you play, shows flea prices and
+what makes money there, and gives you and your friends a private server for chat, voice and watching each other's streams.
 
 - Free, no sign-up, nothing sent to us. Not made by or connected to Battlestate Games.
 - It only reads Tarkov's log files and public tarkov.dev data. It never touches the game or your account.
